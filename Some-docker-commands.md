@@ -6,12 +6,13 @@ docker version
 ```
 Check if the docker engine client and docker engine server are running
 
-Need help?
+## Need help?
+Which Docker are there?
 ```
 docker --help
 ```
 
-Help function docker container run
+Which paramaeters can we give a docker command
 ```
 docker container run --help
 ```
