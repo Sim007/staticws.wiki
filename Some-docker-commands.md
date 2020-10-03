@@ -4,8 +4,9 @@ Which version?
 ```
 docker version
 ```
+Check if the docker engine client and docker engine server are running
 
-Help function
+Need help?
 ```
 docker --help
 ```
