@@ -1,3 +1,5 @@
-Check of docker is working:
+#Check of docker is working:
 
+```
 docker version
+```
